@@ -1,0 +1,10 @@
+a=5
+b=2
+sum=a+b
+print(sum)
+diff=a-b
+print(diff)
+product=a*b
+print(product)
+div=a/b
+print(div)
